@@ -15,7 +15,7 @@ load_dotenv()
 MAX_SEARCHES = 3      # hard cap on the loop
 MAX_TOKENS = 12_000   # stop searching once this many tokens are used
 
-llm = init_chat_model(os.getenv("MODEL", "groq:openai/gpt-oss-120b"), temperature=0)
+llm = init_chat_model(os.getenv("MODEL", "groq:openai/gpt-oss-20b"), temperature=0)
 tavily = TavilyClient()  # reads TAVILY_API_KEY
 
 
