@@ -1,0 +1,671 @@
+[
+  {
+    "question": "What is biomass energy and why is it important?",
+    "unanswerable": false,
+    "retrieved_pages": [
+      2,
+      2,
+      3,
+      6
+    ],
+    "retrieval_hit": true,
+    "written": 0,
+    "claims": [],
+    "correctness": 0.0,
+    "relevant": false,
+    "answered": false,
+    "tokens": 5303,
+    "seconds": 8
+  },
+  {
+    "question": "Explain the different biomass conversion technologies.",
+    "unanswerable": false,
+    "retrieved_pages": [
+      2,
+      3,
+      6,
+      2,
+      6
+    ],
+    "retrieval_hit": true,
+    "written": 8,
+    "claims": [
+      {
+        "text": "Traditional solid biomass is used directly for combustion.",
+        "page": 3
+      },
+      {
+        "text": "Non\u2011traditional biomass is converted into liquid fuels such as ethanol and methanol for engine use.",
+        "page": 3
+      },
+      {
+        "text": "Biogas is produced by anaerobic fermentation of biomass to obtain a gaseous fuel.",
+        "page": 3
+      },
+      {
+        "text": "Pyrolysis is a thermochemical conversion process in which biomass is heated in the absence of air.",
+        "page": 6
+      },
+      {
+        "text": "During pyrolysis, cellulose and lignin break down, leaving a solid char while releasing liquid and gaseous products.",
+        "page": 6
+      },
+      {
+        "text": "At temperatures around 500\u202f\u00b0C, pyrolysis yields larger quantities of liquid products.",
+        "page": 6
+      },
+      {
+        "text": "At temperatures close to 1000\u202f\u00b0C, combustible gases become the major products of pyrolysis.",
+        "page": 6
+      },
+      {
+        "text": "Gaseous products from biomass conversion mainly contain carbon monoxide and hydrogen.",
+        "page": 6
+      }
+    ],
+    "correctness": 0.5,
+    "relevant": true,
+    "answered": false,
+    "tokens": 8401,
+    "seconds": 12
+  },
+  {
+    "question": "What factors affect biodigestion?",
+    "unanswerable": false,
+    "retrieved_pages": [
+      10,
+      9,
+      2,
+      10
+    ],
+    "retrieval_hit": true,
+    "written": 8,
+    "claims": [
+      {
+        "text": "Adequate supplies of C, H, O, N, P, and S, especially nitrogen and phosphorus, are essential for microbial growth and efficient biomass degradation.",
+        "page": 10
+      },
+      {
+        "text": "Proper agitation uniformly distributes microorganisms and nutrients, prevents scum formation, and enhances methane production.",
+        "page": 10
+      },
+      {
+        "text": "Hydraulic retention time of 30\u201345 days (up to 60 days) allows complete biomass degradation and higher methane yield.",
+        "page": 10
+      },
+      {
+        "text": "Optimal pH for biomass digestion is 6.5\u20137.5; pH below 6.0 inhibits methanogenic bacteria and reduces methane production.",
+        "page": 9
+      },
+      {
+        "text": "Methane-producing bacteria are most active at 35\u201338\u00b0C; production declines below 20\u00b0C and nearly ceases at 10\u00b0C.",
+        "page": 9
+      },
+      {
+        "text": "Maintaining 8\u201310% total solids provides ideal conditions for efficient anaerobic digestion.",
+        "page": 9
+      },
+      {
+        "text": "Readily biodegradable feedstocks such as cow dung, poultry litter, and plant residues produce more biogas than lignin\u2011rich woody materials.",
+        "page": 10
+      },
+      {
+        "text": "High concentrations of toxic compounds, pesticides, and excessive trace elements inhibit methanogenic bacteria and reduce biogas production.",
+        "page": 10
+      }
+    ],
+    "correctness": 0.5,
+    "relevant": true,
+    "answered": true,
+    "tokens": 7487,
+    "seconds": 10
+  },
+  {
+    "question": "How does a hydroelectric power station work?",
+    "unanswerable": false,
+    "retrieved_pages": [
+      12,
+      11,
+      10,
+      11,
+      19,
+      20
+    ],
+    "retrieval_hit": true,
+    "written": 8,
+    "claims": [
+      {
+        "text": "A hydroelectric power plant includes components such as a catchment area, reservoir, forebay, trash racks, dam, surge tank, spillway, valve house, penstock, power house, draft tube, and tail race.",
+        "page": 12
+      },
+      {
+        "text": "The catchment area is the area behind the dam that collects rain water and drains into a stream or river.",
+        "page": 12
+      },
+      {
+        "text": "The reservoir is the place behind the dam where water is stored.",
+        "page": 12
+      },
+      {
+        "text": "Hydro\u2011electric power stations require a large quantity of water and are built where adequate water is available at a good head.",
+        "page": 11
+      },
+      {
+        "text": "High altitudes create greater forces and pressure for power generation.",
+        "page": 11
+      },
+      {
+        "text": "A dam is constructed to store water and ensure generation of power throughout the year.",
+        "page": 11
+      },
+      {
+        "text": "Storage of water helps equalise the flow of water to the turbines.",
+        "page": 11
+      },
+      {
+        "text": "Water is carried from the main reservoir to the forebay and then to the power house through a penstock.",
+        "page": 20
+      }
+    ],
+    "correctness": 0.5,
+    "relevant": true,
+    "answered": false,
+    "tokens": 8231,
+    "seconds": 10
+  },
+  {
+    "question": "What is geothermal energy and what are its applications?",
+    "unanswerable": false,
+    "retrieved_pages": [
+      26,
+      21,
+      21,
+      22
+    ],
+    "retrieval_hit": true,
+    "written": 8,
+    "claims": [
+      {
+        "text": "Geothermal energy is the thermal energy naturally stored within the Earth's crust.",
+        "page": 21
+      },
+      {
+        "text": "It is a renewable and sustainable energy resource derived from the Earth's internal heat.",
+        "page": 21
+      },
+      {
+        "text": "Geothermal energy has three main applications: generation of electric power, industrial process heat, and space heating for various kinds of buildings.",
+        "page": 26
+      },
+      {
+        "text": "Geothermal fluids used for space heating generally have temperatures from 60\u00b0C to 150\u00b0C.",
+        "page": 26
+      },
+      {
+        "text": "Geothermal resources include all heat stored in the Earth's crust above 15\u00b0C up to a depth of 10 km.",
+        "page": 21
+      },
+      {
+        "text": "This thermal energy can be utilized for electricity generation, direct heating, industrial processes, greenhouse cultivation, and aquaculture.",
+        "page": 21
+      },
+      {
+        "text": "High\u2011pressure steam from geothermal reservoirs drives a steam turbine coupled with an electrical generator to produce electricity.",
+        "page": 22
+      },
+      {
+        "text": "Geothermal reservoirs are the primary source for geothermal power generation.",
+        "page": 22
+      }
+    ],
+    "correctness": 1.0,
+    "relevant": true,
+    "answered": true,
+    "tokens": 6156,
+    "seconds": 8
+  },
+  {
+    "question": "What are some examples of biomass?",
+    "unanswerable": false,
+    "retrieved_pages": [
+      3,
+      2,
+      2,
+      4
+    ],
+    "retrieval_hit": true,
+    "written": 8,
+    "claims": [
+      {
+        "text": "Wood is a traditional solid biomass.",
+        "page": 3
+      },
+      {
+        "text": "Agricultural residues are traditional solid biomass.",
+        "page": 3
+      },
+      {
+        "text": "Wood waste is a type of biomass.",
+        "page": 3
+      },
+      {
+        "text": "Bagasse is a type of biomass.",
+        "page": 3
+      },
+      {
+        "text": "Crops and residues are examples of biomass.",
+        "page": 2
+      },
+      {
+        "text": "Energy crops grown on energy farms are examples of biomass.",
+        "page": 2
+      },
+      {
+        "text": "Animal manure is an example of biomass.",
+        "page": 2
+      }
+    ],
+    "correctness": 1.0,
+    "relevant": true,
+    "answered": true,
+    "tokens": 5848,
+    "seconds": 8
+  },
+  {
+    "question": "What is the optimum pH for biodigestion?",
+    "unanswerable": false,
+    "retrieved_pages": [
+      9,
+      10,
+      5,
+      3
+    ],
+    "retrieval_hit": true,
+    "written": 2,
+    "claims": [
+      {
+        "text": "Biomass digestion is optimum at a pH of 6.5\u20137.5",
+        "page": 9
+      },
+      {
+        "text": "pH below 6.0 inhibits methanogenic bacteria and reduces methane production",
+        "page": 9
+      }
+    ],
+    "correctness": 1.0,
+    "relevant": true,
+    "answered": true,
+    "tokens": 3889,
+    "seconds": 128
+  },
+  {
+    "question": "At what temperature are methane bacteria most active?",
+    "unanswerable": false,
+    "retrieved_pages": [
+      9,
+      3,
+      24,
+      9
+    ],
+    "retrieval_hit": false,
+    "written": 3,
+    "claims": [
+      {
+        "text": "Methane-producing bacteria are most active at 35\u201338\u00b0C.",
+        "page": 9
+      },
+      {
+        "text": "The optimum operating temperature for digestion is approximately 35\u00b0C.",
+        "page": 3
+      },
+      {
+        "text": "Gas production declines below 20\u00b0C and nearly ceases at 10\u00b0C.",
+        "page": 9
+      }
+    ],
+    "correctness": 1.0,
+    "relevant": true,
+    "answered": true,
+    "tokens": 4876,
+    "seconds": 7
+  },
+  {
+    "question": "What C/N ratio is suitable for biodigestion?",
+    "unanswerable": false,
+    "retrieved_pages": [
+      9,
+      10,
+      9,
+      5
+    ],
+    "retrieval_hit": true,
+    "written": 2,
+    "claims": [
+      {
+        "text": "A C/N ratio of approximately 30:1 provides balanced nutrient availability.",
+        "page": 9
+      },
+      {
+        "text": "Excess carbon slows digestion and excess nitrogen causes ammonia inhibition.",
+        "page": 9
+      }
+    ],
+    "correctness": 1.0,
+    "relevant": true,
+    "answered": true,
+    "tokens": 3543,
+    "seconds": 5
+  },
+  {
+    "question": "What is the retention time for biodigestion?",
+    "unanswerable": false,
+    "retrieved_pages": [
+      10,
+      3,
+      4,
+      5
+    ],
+    "retrieval_hit": true,
+    "written": 3,
+    "claims": [
+      {
+        "text": "A hydraulic retention time of 30\u201345 days allows complete biomass degradation and higher methane yield.",
+        "page": 10
+      },
+      {
+        "text": "Retention time can be up to 60 days depending on feedstock.",
+        "page": 10
+      },
+      {
+        "text": "At an optimum temperature of approximately 35\u00b0C, complete decomposition of animal or human waste occurs in about 10 days.",
+        "page": 3
+      }
+    ],
+    "correctness": 0.5,
+    "relevant": true,
+    "answered": true,
+    "tokens": 5161,
+    "seconds": 8
+  },
+  {
+    "question": "What percentage of total solids is ideal for biodigestion?",
+    "unanswerable": false,
+    "retrieved_pages": [
+      4,
+      10,
+      2,
+      9
+    ],
+    "retrieval_hit": true,
+    "written": 1,
+    "claims": [
+      {
+        "text": "Maintaining 8\u201310% total solids provides ideal conditions for efficient anaerobic digestion.",
+        "page": 9
+      }
+    ],
+    "correctness": 1.0,
+    "relevant": true,
+    "answered": true,
+    "tokens": 3784,
+    "seconds": 5
+  },
+  {
+    "question": "What is anaerobic digestion?",
+    "unanswerable": false,
+    "retrieved_pages": [
+      3,
+      3,
+      9,
+      4
+    ],
+    "retrieval_hit": true,
+    "written": 5,
+    "claims": [
+      {
+        "text": "Anaerobic digestion is a biochemical conversion process in which biomass is decomposed by microorganisms in the absence of oxygen.",
+        "page": 3
+      },
+      {
+        "text": "It is mainly used for wet biomass such as animal dung, sewage sludge, green plants, and household organic waste.",
+        "page": 3
+      },
+      {
+        "text": "The process is carried out in an airtight digester provided with a stirring mechanism and heating system to accelerate decomposition.",
+        "page": 3
+      },
+      {
+        "text": "During digestion, the produced biogas accumulates above the slurry and is continuously collected through pipelines.",
+        "page": 3
+      },
+      {
+        "text": "The optimum operating temperature is approximately 35\u00b0C, at which complete decomposition of animal or human waste occurs in about 10 days.",
+        "page": 3
+      }
+    ],
+    "correctness": 1.0,
+    "relevant": true,
+    "answered": true,
+    "tokens": 5581,
+    "seconds": 1754
+  },
+  {
+    "question": "What is produced by fermentation using natural yeast?",
+    "unanswerable": false,
+    "retrieved_pages": [
+      4,
+      5,
+      7,
+      2
+    ],
+    "retrieval_hit": true,
+    "written": 2,
+    "claims": [
+      {
+        "text": "Fermentation using natural yeast converts sugars into ethanol (ethyl alcohol).",
+        "page": 4
+      },
+      {
+        "text": "The fermented solution (beer) contains 6\u201310% alcohol.",
+        "page": 4
+      }
+    ],
+    "correctness": 1.0,
+    "relevant": true,
+    "answered": true,
+    "tokens": 3559,
+    "seconds": 5
+  },
+  {
+    "question": "What is pyrolysis and what does it produce?",
+    "unanswerable": false,
+    "retrieved_pages": [
+      6,
+      8,
+      7,
+      6
+    ],
+    "retrieval_hit": true,
+    "written": 8,
+    "claims": [
+      {
+        "text": "Pyrolysis is a thermochemical conversion process in which biomass is heated in the absence of air.",
+        "page": 6
+      },
+      {
+        "text": "Biomass is first pulverized or shredded before being fed into a reactor.",
+        "page": 6
+      },
+      {
+        "text": "Pyrolysis produces a solid char, liquid products, and gaseous products.",
+        "page": 6
+      },
+      {
+        "text": "At temperatures around 500\u202f\u00b0C, larger quantities of liquid products are formed.",
+        "page": 6
+      },
+      {
+        "text": "At temperatures close to 1000\u202f\u00b0C, combustible gases become the major products.",
+        "page": 6
+      },
+      {
+        "text": "Liquid products from pyrolysis consist mainly of oils and tars.",
+        "page": 6
+      },
+      {
+        "text": "Gaseous products from pyrolysis mainly contain carbon monoxide and hydrogen.",
+        "page": 6
+      },
+      {
+        "text": "The char produced by pyrolysis can be compressed into briquettes for use as solid fuel.",
+        "page": 6
+      }
+    ],
+    "correctness": 1.0,
+    "relevant": true,
+    "answered": true,
+    "tokens": 6480,
+    "seconds": 8
+  },
+  {
+    "question": "What is gasification?",
+    "unanswerable": false,
+    "retrieved_pages": [
+      8,
+      8,
+      8,
+      5
+    ],
+    "retrieval_hit": true,
+    "written": 7,
+    "claims": [
+      {
+        "text": "Gasification is a thermochemical process in which biomass is heated with a limited supply of oxygen or air.",
+        "page": 8
+      },
+      {
+        "text": "The reactor temperature in gasification is increased to above 1000\u00b0C, causing part of the biomass to burn and supply heat for the reaction.",
+        "page": 8
+      },
+      {
+        "text": "Gasification produces a much larger quantity of fuel gas and only a very small amount of liquid products.",
+        "page": 8
+      },
+      {
+        "text": "In air\u2011blown gasifiers, the product gas has a low calorific value of about 5\u202fMJ/m\u00b3 because it contains nearly 40\u202f% nitrogen.",
+        "page": 8
+      },
+      {
+        "text": "In oxygen\u2011fed gasifiers, the fuel gas has a medium calorific value of about 10\u201320\u202fMJ/m\u00b3.",
+        "page": 8
+      },
+      {
+        "text": "Steam gasification is a modification of gasification in which biomass reacts with steam at high temperature and pressure.",
+        "page": 8
+      },
+      {
+        "text": "Steam gasification can directly convert woody biomass into methane.",
+        "page": 8
+      }
+    ],
+    "correctness": 0.5,
+    "relevant": true,
+    "answered": true,
+    "tokens": 6403,
+    "seconds": 13306
+  },
+  {
+    "question": "What is the job of the penstock and turbine in a hydro plant?",
+    "unanswerable": false,
+    "retrieved_pages": [
+      16,
+      15,
+      14,
+      19,
+      20,
+      22
+    ],
+    "retrieval_hit": true,
+    "written": 8,
+    "claims": [
+      {
+        "text": "Penstocks are open or closed conduits which carry water to the turbines.",
+        "page": 16
+      },
+      {
+        "text": "The power house is where the conversion of hydraulic energy to electrical energy takes place.",
+        "page": 16
+      },
+      {
+        "text": "Francis turbine is used in medium head hydroelectric power plants.",
+        "page": 20
+      },
+      {
+        "text": "Pelton wheel turbine is used in high head hydroelectric power plants.",
+        "page": 19
+      },
+      {
+        "text": "The thickness of the penstock increases with the head or working pressure.",
+        "page": 16
+      },
+      {
+        "text": "Concrete penstocks are suitable for low heads (< 30 m).",
+        "page": 16
+      },
+      {
+        "text": "Steel penstocks can be designed for any head.",
+        "page": 16
+      }
+    ],
+    "correctness": 0.5,
+    "relevant": true,
+    "answered": false,
+    "tokens": 8079,
+    "seconds": 10
+  },
+  {
+    "question": "Besides electricity, what are hydroelectric projects useful for?",
+    "unanswerable": false,
+    "retrieved_pages": [
+      18,
+      24,
+      18,
+      11
+    ],
+    "retrieval_hit": true,
+    "written": 2,
+    "claims": [
+      {
+        "text": "Hydroelectric projects help in controlling floods.",
+        "page": 18
+      },
+      {
+        "text": "Hydroelectric projects help in irrigation.",
+        "page": 18
+      }
+    ],
+    "correctness": 0.5,
+    "relevant": true,
+    "answered": true,
+    "tokens": 3789,
+    "seconds": 5
+  },
+  {
+    "question": "What is the exact overall efficiency of a particular hydroelectric power station?",
+    "unanswerable": true,
+    "retrieved_pages": [
+      10,
+      19,
+      12,
+      11
+    ],
+    "retrieval_hit": false,
+    "written": 1,
+    "claims": [],
+    "correctness": 0.0,
+    "relevant": false,
+    "answered": false,
+    "tokens": 4507,
+    "seconds": 6
+  }
+]

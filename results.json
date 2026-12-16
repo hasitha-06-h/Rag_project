@@ -1,0 +1,147 @@
+[
+  {
+    "question": "What is biomass energy and why is it important?",
+    "unanswerable": false,
+    "retrieved_pages": [
+      2,
+      2,
+      3,
+      6
+    ],
+    "retrieval_hit": true,
+    "written": 8,
+    "claims": [
+      {
+        "text": "Biomass is organic matter produced by terrestrial and aquatic plants and their derivatives.",
+        "page": 2
+      },
+      {
+        "text": "Biomass includes forest crops and residues, energy crops grown on \u201cenergy farms,\u201d and animal manure.",
+        "page": 2
+      },
+      {
+        "text": "Unlike coal, oil, and natural gas, biomass is a renewable energy source because plant life renews every year.",
+        "page": 2
+      },
+      {
+        "text": "Biomass is an indirect form of solar energy, as plants capture and store solar energy through photosynthesis in chemical form.",
+        "page": 2
+      },
+      {
+        "text": "Biomass is one of the important renewable energy resources along with solar, wind, ocean thermal, tidal wave, geothermal, and nuclear energy.",
+        "page": 2
+      },
+      {
+        "text": "Biomass resources are classified into traditional solid biomass, non\u2011traditional liquid fuels, and biogas.",
+        "page": 3
+      },
+      {
+        "text": "Biomass includes wood waste and bagasse, which have the potential for generating substantial electric power.",
+        "page": 3
+      }
+    ],
+    "correctness": 1.0,
+    "relevant": true,
+    "answered": true,
+    "tokens": 6066,
+    "seconds": 8
+  },
+  {
+    "question": "Explain the different biomass conversion technologies.",
+    "unanswerable": false,
+    "retrieved_pages": [
+      2,
+      3,
+      6,
+      2
+    ],
+    "retrieval_hit": true,
+    "written": 8,
+    "claims": [
+      {
+        "text": "Biomass is organic matter produced by terrestrial and aquatic plants and their derivatives, including forest crops, residues, energy crops, and animal manure.",
+        "page": 2
+      },
+      {
+        "text": "Traditional solid biomass includes wood and agricultural residues used directly for combustion.",
+        "page": 3
+      },
+      {
+        "text": "Non\u2011traditional biomass is converted into liquid fuels such as ethanol and methanol for engine use.",
+        "page": 3
+      },
+      {
+        "text": "Biogas is produced by anaerobic fermentation of biomass.",
+        "page": 3
+      },
+      {
+        "text": "At temperatures close to 1000\u202f\u00b0C, biomass pyrolysis produces mainly combustible gases.",
+        "page": 6
+      },
+      {
+        "text": "Pyrolysis yields liquid products mainly oils and tars.",
+        "page": 6
+      },
+      {
+        "text": "The gas produced in pyrolysis is generally used to maintain the reactor temperature.",
+        "page": 6
+      }
+    ],
+    "correctness": 0.5,
+    "relevant": true,
+    "answered": false,
+    "tokens": 5648,
+    "seconds": 9
+  },
+  {
+    "question": "What factors affect biodigestion?",
+    "unanswerable": false,
+    "retrieved_pages": [
+      10,
+      9,
+      2,
+      10
+    ],
+    "retrieval_hit": true,
+    "written": 8,
+    "claims": [
+      {
+        "text": "Adequate supplies of C, H, O, N, P, and S, especially nitrogen and phosphorus, are essential for microbial growth and efficient biomass degradation.",
+        "page": 10
+      },
+      {
+        "text": "Proper agitation uniformly distributes microorganisms and nutrients, prevents scum formation, and enhances methane production.",
+        "page": 10
+      },
+      {
+        "text": "Hydraulic retention time of 30\u201345 days (up to 60 days) allows complete biomass degradation and higher methane yield.",
+        "page": 10
+      },
+      {
+        "text": "Optimal pH for biomass digestion is 6.5\u20137.5; pH below 6.0 inhibits methanogenic bacteria and reduces methane production.",
+        "page": 9
+      },
+      {
+        "text": "Methane-producing bacteria are most active at 35\u201338\u00b0C; production declines below 20\u00b0C and nearly ceases at 10\u00b0C.",
+        "page": 9
+      },
+      {
+        "text": "Maintaining 8\u201310% total solids provides ideal conditions for efficient anaerobic digestion.",
+        "page": 9
+      },
+      {
+        "text": "Readily biodegradable feedstocks such as cow dung, poultry litter, and plant residues produce more biogas than lignin-rich woody materials.",
+        "page": 10
+      },
+      {
+        "text": "High concentrations of toxic compounds, pesticides, and excessive trace elements inhibit methanogenic bacteria and reduce biogas production.",
+        "page": 10
+      }
+    ],
+    "correctness": 0.5,
+    "relevant": true,
+    "answered": false,
+    "tokens": 6313,
+    "seconds": 8
+  }
+]
